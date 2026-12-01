@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Legacy auxiliary scripts and backup copies (not part of the app build).
+    "scripts/**",
+    "backups/**",
   ]),
 ]);
 

@@ -65,6 +65,9 @@ export const metadata: Metadata = {
   verification: {
     google: "ZPrZaCkdUpgHVMUA2oiyqwv9hfMAjiohoji5bCkCMRo",
   },
+  other: {
+    "google-adsense-account": "ca-pub-9710418432642580",
+  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
